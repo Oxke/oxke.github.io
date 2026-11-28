@@ -23,7 +23,7 @@ function Contact() {
         />, with fingerprint ending in <code>31464411</code>.
       </p>
       <p>
-        Finally, here is my{" "}
+        I'm also on <TopicButton href="https://cip.osea.dev/@oxke" text="Mastodon" /> and, finally, here is my{" "}
          <TopicButton
           href="https://github.com/Oxke"
           text="GitHub"
