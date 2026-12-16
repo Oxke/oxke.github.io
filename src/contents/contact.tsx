@@ -18,7 +18,7 @@ function Contact() {
       <p>
         In both cases, if you want you can send me a GnuPG/PGP encrypted email, and you can verify my signatures using my{" "}
          <TopicButton
-          href="https://oxke.altervista.org/gpg/31464411.pub"
+          href="https://gpg.osea.dev/31464411.pub"
           text="gpg public key"
         />, with fingerprint ending in <code>31464411</code>.
       </p>
